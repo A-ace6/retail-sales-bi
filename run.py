@@ -102,7 +102,7 @@ def run(source):
         for view in ["overview","monthly","category_performance","segments","high_value_customers"]:
             export(db, results, view, "SELECT * FROM " + view + (" ORDER BY month" if view=="monthly" else ""))
         export(db, results, "may_channels", (ROOT/"sql/may_review.sql").read_text(encoding="utf-8"))
-        (results/"quality.json").write_text(json.dumps({**checks,"checks":validations},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        (results/"quality.json").write_text(json.dumps({**checks,"checks":validations},ensure_ascii=False,indent=2)+"\n",encoding="utf-8", newline="\n")
         from powerbi_build import generate
         generate(db, ROOT)
         db.commit()
