@@ -1,0 +1,23 @@
+{
+  "raw_lines": 62884,
+  "joined_lines": 62884,
+  "orders": 26326,
+  "buyers": 11887,
+  "independent_gmv_cents": 5575547959,
+  "repeat_buyers": 7272,
+  "first_order": "2016-01-01",
+  "last_order": "2021-02-20",
+  "p80_usd": 7496.39,
+  "checks": {
+    "join_preserves_line_count": true,
+    "positive_lines": true,
+    "one_customer_date_channel_per_order": true,
+    "order_count_matches_source": true,
+    "buyers_match_source": true,
+    "repeat_buyers_match_source": true,
+    "amount_reconciles_to_cent": true,
+    "category_amount_reconciles": true,
+    "segment_amount_reconciles": true,
+    "month_amount_reconciles": true
+  }
+}

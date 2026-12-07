@@ -1,0 +1,133 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "dffbf7d18b4918758f44",
+  "position": {
+    "x": 16,
+    "y": 203,
+    "z": 219,
+    "width": 1244,
+    "height": 489
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "高价值客户"
+                    }
+                  },
+                  "Property": "客户编号"
+                }
+              },
+              "queryRef": "高价值客户.客户编号"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "高价值客户"
+                    }
+                  },
+                  "Property": "运营组"
+                }
+              },
+              "queryRef": "高价值客户.运营组"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "高价值客户"
+                    }
+                  },
+                  "Property": "累计购买额"
+                }
+              },
+              "queryRef": "高价值客户.累计购买额"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "高价值客户"
+                    }
+                  },
+                  "Property": "累计订单"
+                }
+              },
+              "queryRef": "高价值客户.累计订单"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "高价值客户"
+                    }
+                  },
+                  "Property": "距末单天数"
+                }
+              },
+              "queryRef": "高价值客户.距末单天数"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "高价值客户"
+                  }
+                },
+                "Property": "累计购买额"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'高价值客户清单 · 按累计购买额排序'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
